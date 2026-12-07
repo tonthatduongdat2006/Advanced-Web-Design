@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Women's Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shop">
+
+    <header class="topbar">
+        <h1>WOMEN'S PRODUCTS</h1>
+
+        <nav class="categories">
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="clothings">Clothings</button>
+            <button class="filter" data-filter="bags">Bags</button>
+            <button class="filter" data-filter="shoes">Shoes</button>
+            <button class="filter" data-filter="watches">Watches</button>
+            <button class="filter" data-filter="googles">Googles</button>
+        </nav>
+    </header>
+
+    <section class="content">
+        <div class="products" id="products">
+
+            <article class="product-card" data-category="bags">
+                <div class="product-photo photo-bag"></div>
+                <h2>Women Bags</h2>
+                <div class="price"><strong>€100.00</strong></div>
+                <button class="cart-button" data-name="Women Bags" data-price="100">
+                    ADD TO CART
+                </button>
+            </article>
+
+            <article class="product-card" data-category="googles">
+                <div class="product-photo photo-glasses"></div>
+                <h2>Women Glasses</h2>
+                <div class="price"><strong>€25.00</strong></div>
+                <button class="cart-button" data-name="Women Glasses" data-price="25">
+                    ADD TO CART
+                </button>
+            </article>
+
+            <article class="product-card" data-category="clothings">
+                <div class="product-photo photo-clothing"></div>
+                <h2>Women Clothing</h2>
+                <div class="price"><strong>€50.00</strong></div>
+                <button class="cart-button" data-name="Women Clothing" data-price="50">
+                    ADD TO CART
+                </button>
+            </article>
+
+            <article class="product-card" data-category="shoes">
+                <div class="product-photo photo-shoes"></div>
+                <h2>Women Shoes</h2>
+                <div class="price"><strong>€75.00</strong></div>
+                <button class="cart-button" data-name="Women Shoes" data-price="75">
+                    ADD TO CART
+                </button>
+            </article>
+
+            <article class="product-card" data-category="watches">
+                <div class="product-photo photo-watch"></div>
+                <h2>Women Watches</h2>
+                <div class="price"><strong>€90.00</strong></div>
+                <button class="cart-button" data-name="Women Watches" data-price="90">
+                    ADD TO CART
+                </button>
+            </article>
+
+        </div>
+
+        <aside class="hero">
+            <div class="hero-shade"></div>
+            <div class="hero-content">
+                <p>FOR WOMEN</p>
+                <button id="view-all">VIEW ALL</button>
+            </div>
+        </aside>
+    </section>
+
+    <section class="cart-panel" id="cart-panel" hidden>
+        <h2>Shopping Cart</h2>
+        <ul id="cart-items"></ul>
+        <p id="cart-total">Total: €0.00</p>
+        <button id="clear-cart">CLEAR CART</button>
+        <button id="close-cart">CLOSE</button>
+    </section>
+
+    <footer>
+        IT TEAM
+        <button id="cart-toggle">
+            <span id="cart-count">0 items in cart</span>
+        </button>
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
