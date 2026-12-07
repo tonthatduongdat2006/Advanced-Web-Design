@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>ZERO</title>
+    <!-- Nối với file CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. Thanh menu trên cùng -->
+    <div class="header">
+        <div class="logo">ZËRO</div>
+        
+        <div class="menu">
+            <a href="#">TRANG CHỦ</a>
+            <a href="#">DESIGN</a>
+            <a href="#">VÁY</a>
+            <a href="#">ÁO</a>
+            <a href="#">QUẦN</a>
+            <a href="#">ABOUT</a>
+        </div>
+
+        <div>
+            👤 🛒 (<span id="cart-count">0</span>)
+            <input type="text" placeholder="Search...">
+        </div>
+    </div>
+
+    <!-- 2. Khu vực danh sách sản phẩm -->
+    <div class="container">
+        <h2>Sản phẩm bán chạy</h2>
+
+        <div class="product-list">
+            <!-- Sản phẩm 1 -->
+            <div class="product-card">
+                <img src="images1.jpg">
+                <p>Áo dài thêu họa tiết</p>
+                <p>122000đ</p>
+                <button class="cart-btn" onclick="themVaoGio('Áo dài thêu họa tiết')">🛒</button>
+            </div>
+
+            <!-- Sản phẩm 2 -->
+            <div class="product-card">
+                <img src="images2.jpg">
+                <p>Áo dài truyền thống</p>
+                <p>400000đ</p>
+                <button class="cart-btn" onclick="themVaoGio('Áo dài truyền thống')">🛒</button>
+            </div>
+
+            <!-- Sản phẩm 3 -->
+            <div class="product-card">
+                <img src="images3.jpg">
+                <p>Áo dài</p>
+                <p>350000đ</p>
+                <button class="cart-btn" onclick="themVaoGio('Áo dài')">🛒</button>
+            </div>
+
+            <!-- Sản phẩm 4 (Mới thêm) -->
+            <div class="product-card">
+                <img src="images4.jpg">
+                <p>Áo dài hiện đại</p>
+                <p>564000đ</p>
+                <button class="cart-btn" onclick="themVaoGio('Áo dài hiện đại')">🛒</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Nối với file JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
