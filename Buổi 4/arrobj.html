@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop DEBUG</title>
+    <link rel="stylesheet" href="arrobj.css">
+</head>
+<body onload="listProducts()">
+
+    <header>
+        <div class="logo">
+            <h2>Shop DEBUG</h2>
+        </div>
+
+        <nav>
+            <a href="#home">Trang chủ</a>
+            <a href="#man">Thời Trang Nam</a>
+            <a href="#woment">Thời Trang Nữ</a>
+            <a href="#news">Tin Tức</a>
+        </nav>
+
+        <div class="search">
+            <input type="text" placeholder="Tìm Kiếm ...">
+            <button>Tìm Kiếm</button>
+        </div>
+    </header>
+
+    <main id="home">
+
+        <section id="man">
+            <h1>THỜI TRANG NAM</h1>
+            <div class="product-list" id="man-list">
+            </div>
+        </section>
+
+        <section id="woment">
+            <h1>THỜI TRANG NỮ</h1>
+            <div class="product-list" id="woment-list">
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>IT TEAM</p>
+    </footer>
+
+    <script src="arrobj.js"></script>
+</body>
+</html>
